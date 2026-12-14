@@ -760,7 +760,8 @@
   .hero-nameplate h2 {
     position: relative !important;
     transform: translate(-37px, 10px) !important;
-    font-size: 80px !important;
+    font-size: clamp(70px, 10.5vw, 62px) !important;
+    white-space: nowrap;
   }
 }
 /* MOBILE: PORTFOLIO LABEL SIZE */
