@@ -108,7 +108,22 @@ export default function Home() {
 
     <section className="hero" id="home" ref={heroRef}>
       <GlassBubbles className="hero-bubbles"/>
-      <div className="hero-meta"><span className="hero-role"><i className="status-dot"/> END-TO-END PRODUCT ENGINEERING <small>(Software Developer)</small></span><span className="hero-location"><Image src="/assets/location-pin.png" alt="" width={30} height={36}/> NEPAL <b>·</b> OPEN TO GLOBAL OPPORTUNITIES</span></div>
+      <div className="hero-meta">
+  <span className="hero-role">
+    <i className="status-dot" />
+    <span>
+      END-TO-END PRODUCT ENGINEERING
+      <small style={{ display: "block", marginTop: "5px", marginLeft: "-1px" }}>
+        (Software Engineer | Full-Stack • AI/ML • Cloud & DevOps)
+      </small>
+    </span>
+  </span>
+
+  <span className="hero-location">
+    <Image src="/assets/location-pin.png" alt="" width={30} height={36} />
+    NEPAL <b>·</b> OPEN TO GLOBAL OPPORTUNITIES
+  </span>
+</div>
       <div className="hero-copy-left"><span className="eyebrow">FROM PROBLEM TO PRODUCT</span><h1>Building<br/><em>intelligent</em><br/>experiences<span>.</span></h1><p>Full-stack engineering, applied AI and cloud-native automation — connected into products people can actually use.</p><a href="#projects" className="primary-link">EXPLORE MY WORK <ArrowDown size={16}/></a></div>
       <div className="portrait-stage">
         <div className="portrait-halo"/>
