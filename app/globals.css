@@ -990,7 +990,7 @@
   }
   /* Enlarge Problem on mobile */
   .intro-grid h2 .mindset-step:first-child .mindset-word {
-  transform: translate(10px, 0px) !important;
+  transform: translate(0px, 0px) !important;
   font-size: 1.5em !important;
   }
   /* Mobile: independently position each word */
