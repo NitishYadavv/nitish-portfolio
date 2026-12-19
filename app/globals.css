@@ -758,7 +758,7 @@
     white-space: nowrap !important;
     width: max-content !important;
     margin: 12px 0 0 -155px !important;
-    font-size: 5.5px !important;
+    font-size: 4px !important;
   }
 
   .hero-location {
@@ -914,5 +914,123 @@
     position: relative;
     top: -10px;
     left: 0px;
+  }
+}
+
+/* MINDSET — desktop layout alignment */
+@media (min-width: 701px) {
+
+  .mindset-step {
+    display: block !important;
+    position: relative !important;
+    width: 512px !important;
+  }
+
+  .mindset-word {
+    display: block !important;
+    color: #f5f1e8 !important;
+  }
+
+  /* Enlarge and control Problem only */
+  .mindset-step:first-child .mindset-word {
+    transform: translate(0px, -20px);
+    font-size: 1.6em !important;
+  }
+  /* control Logic,code and impact independently */
+  /* Individual word positioning */
+  .mindset-step:nth-child(2) .mindset-word {
+  transform: translate(130px, -30px);
+  font-size: 1.1em !important;
+  }
+
+  .mindset-step:nth-child(3) .mindset-word {
+  transform: translate(130px, -20px);
+  font-size: 1.1em !important;
+  }
+
+  .mindset-impact {
+  transform: translate(70px, -60px);
+  font-size: 1.3em !important;
+  }
+  
+  /* Keep all three arrows on the same vertical centre line */
+  .mindset-step em {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    font-size: 0.4em !important;
+    line-height: 0.5 !important;
+    font-style: normal !important;
+    color: #d99561 !important;
+    margin: 0.15em 0em 0.7em !important;
+    font-weight: 900 !important;
+    -webkit-text-stroke: 4px #d99561;
+  }
+
+  .mindset-impact {
+    display: block !important;
+    width: 512px !important;
+    color: #e8ac7b !important;
+  }
+}
+
+/* MINDSET — mobile layout only */
+@media (max-width: 700px) {
+
+  .intro-grid h2 .mindset-step {
+    display: block !important;
+    width: 100% !important;
+    position: relative !important;
+  }
+
+  .intro-grid h2 .mindset-word {
+    display: block !important;
+    color: #f5f1e8 !important;
+    transform: none !important;
+  }
+  /* Enlarge Problem on mobile */
+  .intro-grid h2 .mindset-step:first-child .mindset-word {
+  transform: translate(20px, 0px) !important;
+  font-size: 1.6em !important;
+  }
+  /* Mobile: independently position each word */
+  .intro-grid h2 .mindset-step:nth-child(2) .mindset-word {
+  transform: translate(100px, 0px) !important;
+  font-size: 1.2em !important;
+  }
+
+  .intro-grid h2 .mindset-step:nth-child(3) .mindset-word {
+  transform: translate(100px, 0px) !important;
+  font-size: 1.2em !important;
+  }
+  /* MOBILE: independently move Impact */
+  .intro-grid h2 > .mindset-impact {
+  display: block !important;
+  position: relative !important;
+  font-size: 1.2em !important;
+  left: 70px !important;
+  top: 0px !important;
+  transform: none !important;
+  }
+
+  /* Keep all arrows vertically aligned */
+  .intro-grid h2 .mindset-step em {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    font-size: 0.55em !important;
+    line-height: 0.5 !important;
+    font-weight: 900 !important;
+    font-style: normal !important;
+    color: #d99561 !important;
+    -webkit-text-stroke: 2px #d99561;
+    margin: 0.500em 0 0.3em !important;
+  }
+
+  .intro-grid h2 .mindset-impact {
+    display: block !important;
+    width: 100% !important;
+    color: #e8ac7b !important;
+    transform: none !important;
   }
 }

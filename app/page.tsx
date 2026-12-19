@@ -155,7 +155,26 @@ export default function Home() {
       <ScrollSculpture src="/assets/blue-orbs.png" side="left" size={125}/>
       <SectionLabel n="01">THE MINDSET</SectionLabel>
       <div className="intro-grid">
-        <motion.h2 initial={{opacity:0,y:45}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{duration:.8}}>Problem <em>→</em><br/>Logic <em>→</em><br/>Code <em>→</em><br/><span>Impact.</span></motion.h2>
+        <motion.h2
+  initial={{opacity:0,y:45}}
+  whileInView={{opacity:1,y:0}}
+  viewport={{once:true}}
+  transition={{duration:.8}}
+>
+  <span className="mindset-step">
+    <span className="mindset-word">Problem</span>
+    <em>↓</em>
+  </span>
+  <span className="mindset-step">
+    <span className="mindset-word">Logic</span>
+    <em>↓</em>
+  </span>
+  <span className="mindset-step">
+    <span className="mindset-word">Code</span>
+    <em>↓</em>
+  </span>
+  <span className="mindset-impact">Impact.</span>
+</motion.h2>
         <div className="intro-content">
           <p className="large-copy">I’m Nitish — a Computer Science engineer with a builder’s mindset. I turn messy problems into working code, and working code into useful, automated solutions.</p>
           <p>I’m especially interested in applied AI and data-driven systems: taking machine learning models beyond notebooks and integrating them into practical applications. I also enjoy the infrastructure behind reliable software — containers, CI/CD pipelines and cloud services.</p>
